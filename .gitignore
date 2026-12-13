@@ -1,0 +1,7 @@
+# 腳本和清單進版控，私密和大檔不進
+.env
+token.json
+client_secrets.json
+*.mp4
+release_assets/
+__pycache__/
